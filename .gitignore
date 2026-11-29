@@ -5,3 +5,6 @@ target/
 *.class
 .env
 **/application-local.*
+.env
+**/.env
+**/application-local.yml
